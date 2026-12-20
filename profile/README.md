@@ -32,23 +32,23 @@ Imagine your neighbor wants a round table for six. You ask your AI agent to make
 
 ## Why we’re building it
 
-For years, I’ve believed that blockchain was ready for something much bigger. Yet despite all the technological progress, I rarely came across a DApp that made me genuinely excited about the future.
-
-Most people seemed more interested in the price of cryptocurrencies than in what blockchain could actually do for humanity.
+For years, I’ve believed that blockchain was ready for something much bigger. Yet I rarely came across a DApp that genuinely excited me. Most people seemed more interested in the price of cryptocurrencies than in what blockchain could actually do for humanity.
 
 **Back then, blockchain was ready. AI wasn’t.**
 
-Today, that has changed. I don’t see AI as a threat to blockchain. Quite the opposite. I believe the two complement each other.
+Today, everything has changed. AI is evolving at an astonishing pace, surpassing human abilities in a growing number of fields and redefining the value of human labor.
 
-When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. For the first time, I could imagine millions of people building an entire virtual civilization together, simply by expressing their ideas in natural language.
+Some argue that AI poses a threat to blockchain, particularly to the security of cryptographic algorithms. I see things differently. I believe AI and blockchain are becoming complementary technologies, both with a promising future.
 
-**I believe AI and blockchain are the future.**
+When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. Suddenly, I could imagine millions of people building an entire decentralized civilization together.
 
-Imagine a world where you can freely create anything you envision simply by talking to your AI agent. You could even earn a living from your creativity.
+Imagine contributing your ideas and bringing them to life with AI agents, whether it’s a luxury home, a stunning sports car, or even the flag of a nation you founded. You could then publish your creations on the blockchain as permanent digital assets, trade them, earn crypto, and help power the economy of this decentralized world.
 
-Thanks to blockchain technology, your assets truly belong to you. You are free to own, trade, and profit from what you create. And together with others, you have the power to shape the future of this decentralized world.
+Would this world end up as flawed as our real world? Or could we build a beautiful utopia?
 
-That’s why we’re building **My AI World**.
+**I don’t know. But I can’t wait to find out.**
+
+That’s why I’m building **My AI World**.
 
 ## What will you build?
 
