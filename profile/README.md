@@ -18,7 +18,7 @@ That’s the kind of decentralized world we’re building. You’ll design asset
 
 ## What would you build?
 
-To everyone in the crypto community, welcome to **My AI World**. Maybe you’ve always dreamed of designing a town or founding a country with friends. If that feels out of reach in real life, start here with a patch of land.
+To everyone in the crypto community, welcome to **My AI World**. If some of your dreams feel out of reach in real life, here you can start from scratch. Together, we can build the world we’ve always wanted to live in.
 
 **Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
 
