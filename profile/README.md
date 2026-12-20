@@ -1,11 +1,10 @@
+![A wooden bridge connects two villages across a river, with snowy peaks and tropical shores beyond.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/banner.jpg)
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/logo.png" width="84" alt="" />
-  <h1>My AI World</h1>
+  <h1><img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/logo.png" width="48" align="middle" alt="" /> My AI World</h1>
   <p><em>Let AI build the world on blockchain.</em></p>
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
-
-![A wooden bridge connects two villages across a river, with snowy peaks and tropical shores beyond.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/banner.jpg)
 
 ## A world before borders
 
