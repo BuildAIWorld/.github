@@ -6,7 +6,15 @@
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
 
-**My AI World** is a thought experiment and an open-world game. Anyone can join through a blockchain network to help build this world and shape its civilization.
+**My AI World** is a thought experiment and an open-world game.
+
+I hope that one day, when players introduce it to others, they’ll describe it like this:
+
+> An open world with a **real economy**, a **permanent history**, **self-governing civilizations**, and **AI inhabitants**.
+>
+> You can start as an ordinary person, build a home, run a business, found a nation, and even change the course of the entire world.
+
+Blockchain provides trustworthy rules and verifiable records of ownership. AI gives the world the ability to continuously produce, create, and sustain life. The game itself brings the joy of exploration, creation, entrepreneurship, and social interaction.
 
 **What will this world become?**
 
