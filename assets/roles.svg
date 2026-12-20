@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title desc">
+  <title id="title">Humans define the world. AI creates it. Blockchain governs it.</title>
+  <desc id="desc">People decide what to build, AI agents design assets, and blockchain records ownership and settles trades under shared rules.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d7f4ff"/><stop offset="1" stop-color="#f5fbff"/>
+    </linearGradient>
+    <g id="land">
+      <ellipse cy="39" rx="66" ry="10" fill="#b4dfef"/>
+      <path fill="#144969" d="M-72 0 0 27 72 0 62 23 0 44-62 23Z"/>
+      <path fill="#247e92" d="M-72 0 0 27V44L-62 23Z"/>
+      <path fill="#47be80" d="M-72-8 0 17 72-8V2L0 29-72 2Z"/>
+      <path fill="#a0df66" d="M-72-8 0-34 72-8 0 19Z"/>
+    </g>
+    <g id="block">
+      <path fill="#1292ae" d="M-23-12 0 0V26L-23 14Z"/>
+      <path fill="#185687" d="M23-12 0 0V26L23 14Z"/>
+      <path fill="#60e3ee" d="M-23-12 0-24 23-12 0 0Z"/>
+    </g>
+    <path id="arrow" d="M-33 0H33M22-10 33 0 22 10" stroke="#509bb1" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="star" fill="#ffba21" d="M0-16 4-4 15 0 4 4 0 16-4 4-15 0-4-4Z"/>
+  </defs>
+  <rect width="960" height="292" rx="22" fill="url(#sky)"/>
+  <use href="#arrow" x="320" y="90"/><use href="#arrow" x="640" y="90"/>
+  <g transform="translate(160 101)">
+    <use href="#land"/>
+    <path fill="#459c96" d="M-57-8-29-58 1-8Z"/>
+    <path fill="#fff" d="M-42-35-29-58-16-36-26-41-32-34-36-40Z"/>
+    <path d="M16-4V-73" stroke="#154663" stroke-width="6" stroke-linecap="round"/>
+    <path fill="#fa6841" d="M19-71H61L49-58 61-46H19Z"/>
+    <path d="M-20 7Q-13-6 12-3" stroke="#fff5c4" fill="none" stroke-width="6" stroke-dasharray="7 4"/>
+  </g>
+  <g transform="translate(480 101)">
+    <use href="#land"/>
+    <path fill="#fff2ce" d="M-38-28-16-55 8-28V5L-38-6Z"/>
+    <path fill="#e6aa5f" d="M8-28 43-38V-6L8 5Z"/>
+    <path fill="#f67838" d="M-16-56 19-65 50-37 7-25Z"/>
+    <path fill="#a83929" d="M-46-28-16-61 12-26 5-23-16-49-39-24Z"/>
+    <path fill="#20435c" d="M-23-2V-23L-9-20V1ZM18-22 33-26V-14L18-10Z"/>
+    <use href="#star" x="-48" y="-57"/><use href="#star" x="48" y="-69"/>
+  </g>
+  <g transform="translate(800 101)">
+    <use href="#land"/>
+    <path d="M-33-20 0-55 33-20Z" stroke="#16486a" stroke-width="8" fill="none"/>
+    <use href="#block" y="-55"/><use href="#block" x="-33" y="-19"/><use href="#block" x="33" y="-19"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#0d304b">
+    <g font-size="30" font-weight="bold">
+      <text x="160" y="190">Humans</text><text x="480" y="190">AI agents</text><text x="800" y="190">Blockchain</text>
+    </g>
+    <g font-size="22">
+      <text x="160" y="228">Set the rules and decide<tspan x="160" dy="29">what to build.</tspan></text>
+      <text x="480" y="228">Turn your ideas into<tspan x="480" dy="29">homes, tools, and goods.</tspan></text>
+      <text x="800" y="228">Records ownership and<tspan x="800" dy="29">settles trades by the rules.</tspan></text>
+    </g>
+  </g>
+</svg>

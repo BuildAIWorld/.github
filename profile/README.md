@@ -6,18 +6,20 @@
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
 
-## A world before borders
+**My AI World** is a game that uses AI and blockchain to simulate how civilizations grow. You start in the **Unclaimed Lands**, before there are countries or borders. Explore the coast, head inland, and find a plot of land to call your own.
 
-What happens when players arrive on a continent with no countries, no borders, and no government?
+## From a homestead to a market
 
-**My AI World** is a game about building a civilization from the ground up. Each blockchain represents a continent. The first is **Vara**, where you can explore the Unclaimed Lands, gather resources, and claim land on a local development chain.
+Imagine clearing a patch of land beside a river. You ask your AI agent to design a home with a waterwheel. You ask it to connect the wheel to a millstone. Now your neighbors have a place to grind their grain.
 
-## The world we want to build
+That’s the kind of decentralized world we’re building. You’ll design assets with your AI agent, register ownership on-chain, and create something other players can use. In time, players will be able to trade land, homes, and goods across the world. A market could start with a single sack of flour.
 
-Imagine two neighbors who want a bridge across a river. They decide where it should go, describe the design to AI, and agree on how to pay for it. The bridge gives everyone a shorter route to market. Who maintains it? Should crossing it be free? Those decisions belong to the people who live there.
+![Humans set the rules and make choices. AI agents turn ideas into assets. Blockchain records ownership, enforces rules, and settles trades.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
 
-**Humans define the world. AI creates it. Blockchain governs it.**
+## What would you build?
 
-## Join the project
+To everyone in the crypto community, welcome to **My AI World**. Maybe you’ve always dreamed of designing a town or founding a country with friends. If that feels out of reach in real life, start here with a patch of land.
 
-Start with the [local Vara setup](https://github.com/devilyouwei/my-ai-world#quick-start). If you find a bug, tell us where you were on the map, what you tried, and what happened in a [game issue](https://github.com/devilyouwei/my-ai-world/issues).
+**Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
+
+[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. AI-assisted asset creation and the player market are part of our vision for the game. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
