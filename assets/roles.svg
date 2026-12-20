@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title desc">
   <title id="title">Humans define the world. AI creates it. Blockchain governs it.</title>
-  <desc id="desc">People decide what to build, AI agents design assets, and blockchain records ownership and settles trades under shared rules.</desc>
+  <desc id="desc">People make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies adopted by players.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#d7f4ff"/><stop offset="1" stop-color="#f5fbff"/>
@@ -49,9 +49,9 @@
       <text x="160" y="190">Humans</text><text x="480" y="190">AI agents</text><text x="800" y="190">Blockchain</text>
     </g>
     <g font-size="22">
-      <text x="160" y="228">Set the rules and decide<tspan x="160" dy="29">what to build.</tspan></text>
-      <text x="480" y="228">Turn your ideas into<tspan x="480" dy="29">homes, tools, and goods.</tspan></text>
-      <text x="800" y="228">Records ownership and<tspan x="800" dy="29">settles trades by the rules.</tspan></text>
+      <text x="160" y="228">Make decisions,<tspan x="160" dy="29">cooperate, and trade.</tspan></text>
+      <text x="480" y="228">Design and produce<tspan x="480" dy="29">homes, tools, and goods.</tspan></text>
+      <text x="800" y="228">Records ownership and<tspan x="800" dy="29">enforces shared policies.</tspan></text>
     </g>
   </g>
 </svg>

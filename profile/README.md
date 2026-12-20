@@ -6,15 +6,25 @@
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
 
-**My AI World** is a game that uses AI and blockchain to simulate how civilizations grow. You start in the **Unclaimed Lands**, before there are countries or borders. Explore the coast, head inland, and find a plot of land to call your own.
+**My AI World** is a civilization simulation game and a thought experiment. If everyone had an AI agent capable of designing a city, but only a few people owned the land it could stand on, **who would shape that civilization?**
 
-## From a homestead to a market
+You begin in the **Unclaimed Lands**. There are no countries, borders, or governments. But even before anyone writes a constitution, someone can own the waterfront.
 
-Imagine clearing a patch of land beside a river. You ask your AI agent to design a home with a waterwheel. You ask it to connect the wheel to a millstone. Now your neighbors have a place to grind their grain.
+## Who owns the last ice-free harbor?
 
-That’s the kind of decentralized world we’re building. You’ll design assets with your AI agent, register ownership on-chain, and create something other players can use. In time, players will be able to trade land, homes, and goods across the world. A market could start with a single sack of flour.
+Imagine exploring the northern coast of Vara, the first continent in our world. You discover a sheltered harbor, buy the waterfront, and quarry stone in the hills. With your AI agent, you design and build warehouses and apartment buildings. Other players move in. You earn crypto by selling buildings and trading the goods you produce.
 
-![Humans set the rules and make choices. AI agents turn ideas into assets. Blockchain records ownership, enforces rules, and settles trades.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
+Then winter comes. The shallow bays freeze. Yours is the only harbor still open.
+
+Merchants who once had a choice of ports now depend on you. Do you raise docking fees? Your neighbors could pool their resources to buy the port, negotiate a winter rate, or found a country and vote to fund a public road with a tax on trade. If that road opens next spring, what happens to the value of your waterfront?
+
+That’s how we want to simulate the evolution of civilizations. Climate shapes trade. Ownership gives some people power over others. The rules they negotiate change what’s worth building next.
+
+## Who decides, who produces, and who governs?
+
+AI gives every player the power to produce. People decide what to make, whom to trade with, and how to live together. In this decentralized world, blockchain records who owns each asset, settles trades, and puts governance decisions into effect. If citizens vote for the road tax, a smart contract collects it on each taxable sale and sends it to the national treasury.
+
+![Humans make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
 
 ## What would you build?
 
@@ -22,4 +32,4 @@ To everyone in the crypto community, welcome to **My AI World**. If some of your
 
 **Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
 
-[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. AI-assisted asset creation and the player market are part of our vision for the game. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
+[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. The harbor story imagines how climate, AI production, markets, and player governments could interact in the full game. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
