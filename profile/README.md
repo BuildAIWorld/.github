@@ -10,6 +10,19 @@
 
 **What will this world become?**
 
+## How Humans, AI, and Blockchain Work Together
+
+In the world we’re building, humans make the decisions, AI turns ideas into goods, and blockchain puts shared rules into practice.
+
+- **Humans** design the game’s rules. Players decide where to settle, what to build, whom to work with, and what to trade. Communities shape their own policies.
+- **AI agents** turn plain-language requests into designs and use in-game resources to produce homes, tools, and goods.
+- **Blockchain** records ownership of land and other assets. Smart contracts verify transactions, settle trades, and enforce policies such as tax rates.
+
+![Humans make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
+
+Imagine your neighbor wants a round table for six. You ask your AI agent to make one from oak you gathered. Once you both agree on a price and approve the sale, a smart contract transfers ownership, pays you, and sends any tax due to the treasury.
+
+
 ## Why We’re Building My AI World
 
 For years, I’ve believed that blockchain was ready for something much bigger. Yet despite all the technological progress, I rarely came across a DApp that made me genuinely excited about the future.
@@ -33,14 +46,6 @@ Imagine a world where you can freely create anything you envision simply by talk
 Thanks to blockchain technology, your assets truly belong to you. You are free to own, trade, and profit from what you create. And together with others, you have the power to shape the future of this decentralized world.
 
 That’s why we’re building **My AI World**.
-
-## Who decides, who produces, and who governs?
-
-![Humans make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
-
-Imagine a neighbor asks you to make a dining table. You tell your **AI agent**, “Use the oak I gathered and make a round table for six.” Your agent creates it. **You and your neighbor** agree on a price and approve the trade.
-
-A smart contract on the **blockchain** transfers ownership of the table to your neighbor, pays you, and sends any sales tax set by your community to its treasury.
 
 ## What would you build?
 
