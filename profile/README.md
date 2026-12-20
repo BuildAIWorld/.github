@@ -10,6 +10,30 @@
 
 **What will this world become?**
 
+## Why We’re Building My AI World
+
+For years, I’ve believed that blockchain was ready for something much bigger. Yet despite all the technological progress, I rarely came across a DApp that made me genuinely excited about the future.
+
+Most people seemed more interested in the price of cryptocurrencies than in what blockchain could actually do for humanity.
+
+**Back then, blockchain was ready. AI wasn’t.**
+
+Today, that has changed. I don’t see AI as a threat to blockchain. Quite the opposite. I believe the two complement each other.
+
+**Blockchain provides the infrastructure of a digital civilization.** It establishes ownership, identity, economic systems, and the rules by which people govern themselves.
+
+**AI provides the productive power of that civilization.** It enables ordinary people to turn their imagination into valuable digital creations.
+
+When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. For the first time, I could imagine millions of people building an entire virtual civilization together, simply by expressing their ideas in natural language.
+
+**I believe AI and blockchain are the future.**
+
+Imagine a world where you can freely create anything you envision simply by talking to your AI agent. You can build your dream home, design products, start a business, and earn a living from your creativity.
+
+Thanks to blockchain technology, your assets truly belong to you. You are free to own, trade, and profit from what you create. And together with others, you have the power to shape the future of this decentralized world.
+
+That’s why we’re building **My AI World**.
+
 ## Who owns the last ice-free harbor?
 
 Imagine exploring the northern coast of Vara, the first continent in our world. You discover a sheltered harbor, buy the waterfront, and quarry stone in the hills. With your AI agent, you design and build warehouses and apartment buildings. Other players move in. You earn crypto by selling buildings and trading the goods you produce.
