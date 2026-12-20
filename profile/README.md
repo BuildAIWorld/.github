@@ -1,7 +1,10 @@
 ![A wooden bridge connects two villages across a river, with snowy peaks and tropical shores beyond.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/banner.jpg)
 
 <div align="center">
-  <h1><img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/logo.png" width="48" align="middle" alt="" /> My AI World</h1>
+  <h1><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/heading-dark.svg" />
+    <img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/heading.svg" width="224" alt="My AI World" />
+  </picture></h1>
   <p><em>Let AI build the world on blockchain.</em></p>
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
@@ -16,7 +19,7 @@ I hope that one day, when players introduce it to others, they’ll describe it 
 
 The game itself brings the joy of exploration, creation, entrepreneurship, and social interaction.
 
-**What will this world become?**
+**What will this world become?** 🌍
 
 ## How it works
 
@@ -40,13 +43,13 @@ Today, everything has changed. AI is evolving at an astonishing pace, surpassing
 
 Some argue that AI poses a threat to blockchain, particularly to the security of cryptographic algorithms. I see things differently. I believe AI and blockchain are becoming complementary technologies, both with a promising future.
 
-When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. Suddenly, I could imagine millions of people building an entire decentralized civilization together.
+When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. 🤯 Suddenly, I could imagine millions of people building an entire decentralized civilization together.
 
 Imagine contributing your ideas and bringing them to life with AI agents, whether it’s a luxury home, a stunning sports car, or even the flag of a nation you founded. You could then publish your creations on the blockchain as permanent digital assets, trade them, earn crypto, and help power the economy of this decentralized world.
 
 Would this world end up as flawed as our real world? Or could we build a beautiful utopia?
 
-**I don’t know. But I can’t wait to find out.**
+**I don’t know. But I can’t wait to find out.** 👀
 
 That’s why I’m building **My AI World**.
 
