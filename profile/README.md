@@ -6,9 +6,9 @@
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
 
-**My AI World** is a civilization simulation game and a thought experiment. If everyone had an AI agent capable of designing a city, but only a few people owned the land it could stand on, **who would shape that civilization?**
+**My AI World** is a thought experiment and an open-world game. Anyone can join through a blockchain network to help build this world and shape its civilization.
 
-You begin in the **Unclaimed Lands**. There are no countries, borders, or governments. But even before anyone writes a constitution, someone can own the waterfront.
+**What will this world become?**
 
 ## Who owns the last ice-free harbor?
 
