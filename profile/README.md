@@ -34,21 +34,13 @@ Thanks to blockchain technology, your assets truly belong to you. You are free t
 
 That’s why we’re building **My AI World**.
 
-## Who owns the last ice-free harbor?
-
-Imagine exploring the northern coast of Vara, the first continent in our world. You discover a sheltered harbor, buy the waterfront, and quarry stone in the hills. With your AI agent, you design and build warehouses and apartment buildings. Other players move in. You earn crypto by selling buildings and trading the goods you produce.
-
-Then winter comes. The shallow bays freeze. Yours is the only harbor still open.
-
-Merchants who once had a choice of ports now depend on you. Do you raise docking fees? Your neighbors could pool their resources to buy the port, negotiate a winter rate, or found a country and vote to fund a public road with a tax on trade. If that road opens next spring, what happens to the value of your waterfront?
-
-That’s how we want to simulate the evolution of civilizations. Climate shapes trade. Ownership gives some people power over others. The rules they negotiate change what’s worth building next.
-
 ## Who decides, who produces, and who governs?
 
-AI gives every player the power to produce. People decide what to make, whom to trade with, and how to live together. In this decentralized world, blockchain records who owns each asset, settles trades, and puts governance decisions into effect. If citizens vote for the road tax, a smart contract collects it on each taxable sale and sends it to the national treasury.
-
 ![Humans make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
+
+Imagine a neighbor asks you to make a dining table. You tell your **AI agent**, “Use the oak I gathered and make a round table for six.” Your agent creates it. **You and your neighbor** agree on a price and approve the trade.
+
+A smart contract on the **blockchain** transfers ownership of the table to your neighbor, pays you, and sends any sales tax set by your community to its treasury.
 
 ## What would you build?
 
@@ -56,4 +48,4 @@ To everyone in the crypto community, welcome to **My AI World**. If some of your
 
 **Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
 
-[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. The harbor story imagines how climate, AI production, markets, and player governments could interact in the full game. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
+[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. AI crafting and player trading are planned features. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
