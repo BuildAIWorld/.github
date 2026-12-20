@@ -6,44 +6,54 @@
   <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
 </div>
 
-**My AI World** is a thought experiment and an open-world game.
+**My AI World** is a thought experiment and an open-world game built by AI on blockchain.
 
-I hope one day players will describe it like this:
+I hope that one day, when players introduce it to others, they’ll describe it like this:
 
 > An open world with a **real economy**, a **permanent history**, **self-governing civilizations**, and **AI inhabitants**.
 >
-> You start as an ordinary person. You can build a home, run a business, found a nation, and even change the course of history.
+> You can start as an ordinary person, build a home, run a business, found a nation, and even change the course of the entire world.
+
+The game itself brings the joy of exploration, creation, entrepreneurship, and social interaction.
 
 **What will this world become?**
 
 ## How it works
 
-In the world we’re building, people make decisions, AI powers production, and blockchain enforces shared rules.
+Humans make the decisions. AI provides the productive power of this digital civilization, and blockchain provides the infrastructure for its economy and governance.
 
-- **Humans** decide where to settle, what to build, and whom to trade with. Together, they shape their community’s policies.
-- **AI agents** turn your descriptions into designs and use resources you gather to make homes, tools, and goods.
-- **Blockchain** records who owns each asset. Smart contracts settle trades and apply local policies such as sales taxes.
+- **Humans** design the game’s rules. Players decide where to settle, what to build, whom to work with, and what to trade. Communities shape their own policies.
+- **AI agents** turn plain-language requests into designs and use in-game resources to produce homes, tools, and goods. In our vision, AI inhabitants also take part in the world’s daily life.
+- **Blockchain** provides verifiable identity records and tracks who owns land and other assets. Smart contracts verify transactions, settle trades, and enforce policies such as tax rates.
 
 ![Humans make decisions, cooperate, and trade. AI agents design and produce assets. Blockchain records ownership and enforces policies.](https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/roles.svg)
 
-Say your neighbor wants a round table for six. Your AI agent makes it from oak you gathered. You agree on a price, and once you both approve the sale, a smart contract transfers the table to your neighbor, pays you, and sends any tax due to the treasury.
+Imagine your neighbor wants a round table for six. You ask your AI agent to make one from oak you gathered. Once you both agree on a price and approve the sale, a smart contract transfers ownership, pays you, and sends any tax due to the treasury.
 
 ## Why we’re building it
 
-For years, I saw more excitement about crypto prices than about what people could do with blockchain. Few decentralized apps made me want to spend time in them.
+For years, I’ve believed that blockchain was ready for something much bigger. Yet despite all the technological progress, I rarely came across a DApp that made me genuinely excited about the future.
+
+Most people seemed more interested in the price of cryptocurrencies than in what blockchain could actually do for humanity.
 
 **Back then, blockchain was ready. AI wasn’t.**
 
-Seeing GPT-6.3 Astra create 3D models changed what I thought was possible. I could suddenly imagine millions of people building a civilization together, each starting with a few words in their own language.
+Today, that has changed. I don’t see AI as a threat to blockchain. Quite the opposite. I believe the two complement each other.
 
-That’s why I see AI as a complement to blockchain. AI makes it easier for anyone to create something valuable. Blockchain lets creators keep ownership of their work, trade it, and earn from it.
+When I first saw GPT-6.3 Astra’s 3D modeling capabilities, I was astonished. For the first time, I could imagine millions of people building an entire virtual civilization together, simply by expressing their ideas in natural language.
+
+**I believe AI and blockchain are the future.**
+
+Imagine a world where you can freely create anything you envision simply by talking to your AI agent. You could even earn a living from your creativity.
+
+Thanks to blockchain technology, your assets truly belong to you. You are free to own, trade, and profit from what you create. And together with others, you have the power to shape the future of this decentralized world.
+
+That’s why we’re building **My AI World**.
 
 ## What will you build?
 
-To everyone in the crypto community, welcome to **My AI World**. If a dream feels out of reach in real life, start from scratch here and build it with others.
+To everyone in the crypto community, welcome to **My AI World**. If some of your dreams feel out of reach in real life, here you can start from scratch. Together, we can build the world we’ve always wanted to live in.
 
 **Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
 
-[Explore the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) and buy land with test tokens. AI crafting and player trading are planned features.
-
-[Share your idea](https://github.com/devilyouwei/my-ai-world/issues)
+[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. AI crafting and player trading are planned features. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues)
