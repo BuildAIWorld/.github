@@ -3,7 +3,13 @@
 <div align="center">
   <h1 align="center"><img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/brand.svg" width="312" alt="My AI World" /></h1>
   <p><em>Let AI build the world on blockchain.</em></p>
-  <p><a href="https://github.com/BuildAIWorld/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/BuildAIWorld/my-ai-world">Explore the code</a> · <a href="https://github.com/BuildAIWorld/my-ai-world/issues">Share an idea</a></p>
+  <p>
+    <a href="https://buildaiworld.github.io/"><strong>🏠 Website</strong></a> ·
+    <a href="https://buildaiworld.github.io/web/"><strong>🌍 Preview the World Map</strong></a> ·
+    <a href="https://buildaiworld.github.io/council/"><strong>🏛️ World Council</strong></a> ·
+    <a href="https://buildaiworld.github.io/docs/"><strong>📚 Docs</strong></a>
+  </p>
+  <p><a href="https://github.com/BuildAIWorld/my-ai-world#quick-start">Run the game locally</a> · <a href="https://github.com/BuildAIWorld/my-ai-world">Explore the code</a> · <a href="https://github.com/BuildAIWorld/my-ai-world/issues">Share an idea</a></p>
 </div>
 
 **My AI World** is a thought experiment and an open-world game built by AI on blockchain.
