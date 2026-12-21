@@ -3,7 +3,7 @@
 <div align="center">
   <h1 align="center"><img src="https://raw.githubusercontent.com/BuildAIWorld/.github/main/assets/brand.svg" width="312" alt="My AI World" /></h1>
   <p><em>Let AI build the world on blockchain.</em></p>
-  <p><a href="https://github.com/devilyouwei/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/devilyouwei/my-ai-world">Explore the code</a> · <a href="https://github.com/devilyouwei/my-ai-world/issues">Share an idea</a></p>
+  <p><a href="https://github.com/BuildAIWorld/my-ai-world#quick-start"><strong>Run the game locally</strong></a> · <a href="https://github.com/BuildAIWorld/my-ai-world">Explore the code</a> · <a href="https://github.com/BuildAIWorld/my-ai-world/issues">Share an idea</a></p>
 </div>
 
 **My AI World** is a thought experiment and an open-world game built by AI on blockchain.
@@ -56,4 +56,15 @@ To everyone in the crypto community, welcome to **My AI World**. 👋 If some of
 
 **Burn through crypto tokens to explore the frontier and AI tokens to dream up what comes next.** 🔥
 
-[Try the Unclaimed Lands on local Vara DEV](https://github.com/devilyouwei/my-ai-world#quick-start) to explore and buy land with test tokens. AI crafting and player trading are planned features. [Tell us what you’d build first.](https://github.com/devilyouwei/my-ai-world/issues) 💡
+[Try the Unclaimed Lands on local Vara DEV](https://github.com/BuildAIWorld/my-ai-world#quick-start) to explore and buy land with test tokens. AI crafting and player trading are planned features. [Tell us what you’d build first.](https://github.com/BuildAIWorld/my-ai-world/issues) 💡
+
+## Project repositories
+
+Start with [My AI World](https://github.com/BuildAIWorld/my-ai-world#quick-start) for the game setup and compatible versions. Visit the [project website](https://buildaiworld.github.io/) for a tour.
+
+| Area | Repositories |
+| --- | --- |
+| Game | [Browser client](https://github.com/BuildAIWorld/web) · [World API](https://github.com/BuildAIWorld/world-node) · [Art and resource packs](https://github.com/BuildAIWorld/assets) |
+| World rules | [Blockchain and Vara SDK](https://github.com/BuildAIWorld/blockchain) · [Protocols and game logic](https://github.com/BuildAIWorld/packages) |
+| Community and research | [World Council](https://github.com/BuildAIWorld/council) · [Simulations](https://github.com/BuildAIWorld/experiments) · [Documentation](https://github.com/BuildAIWorld/docs) |
+| Public pages | [Website source](https://github.com/BuildAIWorld/buildaiworld.github.io) · [Organization profile](https://github.com/BuildAIWorld/.github) |
